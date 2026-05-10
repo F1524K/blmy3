@@ -1,0 +1,10 @@
+{
+  "name": "Ceyda Çelebi - Bizim Anı Rotamız",
+  "short_name": "Anı Rotamız",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07140f",
+  "theme_color": "#07140f",
+  "orientation": "portrait-primary",
+  "lang": "tr"
+}

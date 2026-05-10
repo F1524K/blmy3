@@ -1,0 +1,13 @@
+Ceyda Çelebi - Bizim Anı Rotamız
+
+GitHub Pages için:
+1. Bu klasördeki tüm dosyaları aynı repo içine yükle.
+2. index.html repo kökünde kalmalı.
+3. assets klasörü index.html ile aynı seviyede kalmalı.
+4. GitHub Pages'i açınca oluşan link Android ve iOS tarayıcılarında çalışır.
+
+Not:
+- Uygulama statik HTML/CSS/JS olarak hazırlandı.
+- İnternet bağlantısı dışında ek kurulum gerekmez.
+- Android ve iOS klasörleri ayrı ayrı yüklense de aynı deneyimi mobil uyumlu şekilde çalıştırır.
+- Görseller uygulamada assets/web klasöründeki optimize JPEG dosyalarından yüklenir.

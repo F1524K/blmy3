@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07140f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bizim Anı Rotamız" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Ceyda Çelebi | Bizim Anı Rotamız</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="luxCanvas" aria-hidden="true"></canvas>
+
+    <main class="app-shell">
+      <header class="topbar" aria-label="Uygulama başlığı">
+        <button class="brand-mark" type="button" data-reset aria-label="Başa dön">CC</button>
+        <div class="brand-copy">
+          <span>Ceyda Çelebi</span>
+          <small>Bizim anı rotamız</small>
+        </div>
+        <div class="credit">Hazırlayan: <strong>Faik Can Kahya</strong></div>
+      </header>
+
+      <section class="screen intro-screen is-active" data-screen="intro">
+        <figure class="hero-media">
+          <img src="./assets/web/hero-01.jpg" alt="Ceyda ve Faik birlikte" />
+          <figcaption>
+            <span>Başlangıç</span>
+            <strong>Yan yana gelince her şey daha güzel</strong>
+          </figcaption>
+        </figure>
+
+        <div class="intro-copy">
+          <p class="eyebrow">Ceyda'ya özel</p>
+          <h1><span>Bizim</span> <span>anı rotamız</span></h1>
+          <p class="lead">
+            Bazı anılar, bazı cevaplar ve arada kalmış güzel ihtimaller var. İçinden geçen
+            seçeneği işaretle; sonunda bu yolun sana özel notu açılacak.
+          </p>
+          <div class="intro-actions">
+            <button class="button button-primary" type="button" data-start>Başlayalım</button>
+            <button class="button button-quiet" type="button" data-shuffle>Fotoğrafı değiştir</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen decision-screen" data-screen="decision">
+        <figure class="question-media">
+          <img id="stepImage" src="./assets/web/q01.jpg" alt="Ceyda ve Faik anısı" />
+          <figcaption id="stepCaption">Anı 01</figcaption>
+        </figure>
+
+        <div class="question-panel">
+          <div class="progress-row" aria-label="İlerleme">
+            <span id="progressText">1 / 6</span>
+            <div class="progress-track"><span id="progressFill"></span></div>
+          </div>
+          <p class="eyebrow" id="stepKicker">Kalp sorusu</p>
+          <h2 id="stepTitle">Bu an ne anlatıyor?</h2>
+          <p id="stepText">İçinden ilk geçen cevabı seç.</p>
+          <div class="choice-grid" id="choiceGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="screen result-screen" data-screen="result">
+        <div class="result-copy">
+          <p class="eyebrow">Sonuç notu</p>
+          <h2>Ceyda Çelebi, benimle sevgili olmalısın.</h2>
+          <p id="resultReason">
+            Çünkü bu hikaye sadece geçmişte güzel kalan bir anı değil; doğru emekle yeniden
+            güzel olabilecek kadar gerçek.
+          </p>
+          <p class="love-line">Seni çok seviyorum Ceyda.</p>
+          <p class="comfort-note">
+            Bu uygulama sizi strese sokmak için değil, sadece güzel anılarımızı hatırlatmak
+            için üretilmiştir.
+          </p>
+          <div class="final-actions">
+            <button class="button button-primary" type="button" data-celebrate>
+              Benimle sevgili olmalısın
+            </button>
+            <button class="button button-quiet" type="button" data-reset>Başa dön</button>
+          </div>
+        </div>
+
+        <div class="result-gallery" aria-label="Sonuç fotoğrafları">
+          <figure class="result-photo-card">
+            <img src="./assets/web/result-01.jpg" alt="Ceyda ve Faik" />
+            <figcaption>Birbirimize en yakın durduğumuz anlardan biri</figcaption>
+          </figure>
+          <figure class="result-photo-card">
+            <img src="./assets/web/result-02.jpg" alt="Ceyda ve Faik deniz kenarında" />
+            <figcaption>Deniz kadar büyük, sakin kalması gereken bir his</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
